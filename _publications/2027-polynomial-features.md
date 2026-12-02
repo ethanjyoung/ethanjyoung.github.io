@@ -1,5 +1,5 @@
 ---
-title: "One-Step Feature Learning in Two-Layer Networks I: Polynomial Features"
+title: "One-Step Feature Learning in Two-Layer Networks: Polynomial Features"
 collection: publications
 category: conferences
 permalink:
