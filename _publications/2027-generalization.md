@@ -1,5 +1,5 @@
 ---
-title: "One-Step Feature Learning in Two-Layer Networks II: Generalization"
+title: "One-Step Feature Learning in Two-Layer Networks: Generalization"
 collection: publications
 category: conferences
 permalink:
