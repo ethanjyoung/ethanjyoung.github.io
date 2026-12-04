@@ -6,6 +6,10 @@ author_profile: true
 ---
 
 {% include base_path %}
+# Teaching & Service
+* I served as TA for STATS 100A (Introduction to Probability) in F26 and S26
+* I was a reader for STATS 10 (Introduction to Statistical Reasoning) in Sp26 and W26, and for STATS 13 (Introduction to Statistical Methods for Life and Health Sciences) in F25.
+
 # Course Projects
 * **STATS 200C**: High-Dimensional Statistics
  
