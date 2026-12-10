@@ -5,7 +5,7 @@ category: conferences
 permalink:
 excerpt: We characterize the spectral structure of the feature matrix induced by one gradient step.
 date: 2027-01-27
-status: In preparation
+status: Preprint
 venue: ''
 paperurl:
 citation:
