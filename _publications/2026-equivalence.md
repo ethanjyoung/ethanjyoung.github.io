@@ -3,7 +3,7 @@ title: "Asymptotic equivalence of resolvent statistics with data-dependent probe
 collection: publications
 category: manuscripts
 permalink:
-excerpt: We establish a conditional comparison result for traces and bilinear forms of Gram resolvents.
+excerpt: We establish an equivalence result for traces and bilinear forms of Gram resolvents.
 date: 2026-11-16
 status: preprint
 venue: ""
