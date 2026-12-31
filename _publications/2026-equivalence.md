@@ -15,4 +15,4 @@ citation:
 
 _Joint with Rishi Sonthalia and Guido Montúfar._
 
-We prove a conditional equivalence theorem for two random matrix ensembles, covering weighted traces and bilinear forms of their Gram resolvents. The result permits general distributions for fixed-width column blocks in both ensembles. The preprint is available [https://arxiv.org/abs/2612.49118](here).
+We prove a conditional equivalence theorem for two random matrix ensembles, covering weighted traces and bilinear forms of their Gram resolvents. The result permits general distributions for fixed-width column blocks in both ensembles. The preprint is available [here](https://arxiv.org/abs/2612.49118).
